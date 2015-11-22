@@ -8,4 +8,4 @@ Welcome to the BigSpace wiki!
 
 ###Races
 
-A list of races at various stages of development
+[[Here|Races]] is a list of races at various stages of development
