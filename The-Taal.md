@@ -15,7 +15,7 @@ The taal have long since evolved beyond sexual reproduction, instead each member
 The Taal race is divided into families which are made up of members from a variety of castes.
 
 ##Families
-Taal families are made up of a number of taal of a variety of castes. Each family is founded by a progenitor.
+Taal families are made up of a number of taal of a variety of castes. Each family is founded by a progenitor. The most recently formed family was a little over three thousand years ago when the 432nd family was formed.
 
 ###4th Family
 The 4th family is the oldest surviving family in taal society with members numbering in the tens of billions all descended from the 4th progenitor. The three older families have since been lost over the millennia, each fading through war or extinction. Today the 4th family are the most powerful and highest regarded of all taal.
@@ -32,5 +32,9 @@ If approved the scholar's genetic material is used to propagate the next generat
 ###Warriors
 
 ###Workers
+During peacetime the workers are the most numerous of taal society. They are also the most diminutive of their species standing around one metre high. Each taal worker typically lives around a century which also makes them the shortest lived of their species.
+
+It is the workers who most frequently travel the stars acting as diplomats, explorers and scientists for their longer lived counterparts.
 
 #Visits to Earth
+Taal workers visited Earth several times during the 20th century although less times than humanity believed at the time.
