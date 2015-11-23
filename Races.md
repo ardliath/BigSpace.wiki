@@ -13,6 +13,7 @@ Bahrain
 Urcuts
 Tommel
 Shaan
+Bindi
 Zian
 Upnald
 Incanti
