@@ -4,9 +4,13 @@ The Taal (often known as The Greys) are one of the oldest races in the galaxy. T
 
 #History
 
+#Biology
+
 #Culture
+The Taal race is divided into families which are made up of members from a variety of castes.
 
 ##Families
+Taal families are made up of a number of taal of a variety of castes. Each family is founded by a progenitor.
 
 ##Castes
 
