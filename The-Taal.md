@@ -4,6 +4,8 @@ The Taal (often known as The Greys) are one of the oldest races in the galaxy. T
 
 #History
 
+##Visits to Earth
+Taal workers visited Earth several times during the 20th century although less times than humanity believed at the time.
 #Biology
 Each taal caste has a distinct physiology and individuals from different families may differ slightly as their genetic code is tweaked from one generation to the next. Every member of the taal race has several similar features which help identify them.
 
@@ -35,6 +37,3 @@ If approved the scholar's genetic material is used to propagate the next generat
 During peacetime the workers are the most numerous of taal society. They are also the most diminutive of their species standing around one metre high. Each taal worker typically lives around a century which also makes them the shortest lived of their species.
 
 It is the workers who most frequently travel the stars acting as diplomats, explorers and scientists for their longer lived counterparts.
-
-#Visits to Earth
-Taal workers visited Earth several times during the 20th century although less times than humanity believed at the time.
