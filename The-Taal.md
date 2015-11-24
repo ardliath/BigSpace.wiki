@@ -23,6 +23,7 @@ Taal families are made up of a number of taal of a variety of castes. Each famil
 The 4th family is the oldest surviving family in taal society with members numbering in the tens of billions all descended from the 4th progenitor. The three older families have since been lost over the millennia, each fading through war or extinction. Today the 4th family are the most powerful and highest regarded of all taal.
 
 ##Castes
+The taal race is made up of a number of castes, each of these subspecies are specifically adapted to fill a specific role in Taal society.
 
 ###The Progenitor
 For a scholar to be granted permission to form their own family they must gain approval from the heads of the other families. They must also recruit a gene specialist to use their genetic material to form a new family.
@@ -30,10 +31,25 @@ For a scholar to be granted permission to form their own family they must gain a
 If approved the scholar's genetic material is used to propagate the next generations.
 
 ###Scholars
+Scolars are the leaders of taal society, very few in number but extremely long lived the scholars shape the course of their houses for millenia.
 
 ###Warriors
+Taal warriors are among the most disciplined in the galaxy, they are built to defend taal interests across the universe. During times of war billions of taal warriors may be created, during peacetime only a standing army is maintained.
+
+Taal warriors wait until their services are required. They don't require food, rest or stimulation. A warrior can remain on guard for centuries, a quick blink of their double eyelids once or twice a decade is the only indication that the warrior is still attending his duties.
 
 ###Workers
 During peacetime the workers are the most numerous of taal society. They are also the most diminutive of their species standing around one metre high. Each taal worker typically lives around a century which also makes them the shortest lived of their species.
 
 It is the workers who most frequently travel the stars acting as diplomats, explorers and scientists for their longer lived counterparts.
+
+#Technology
+
+##The Fleet
+The taal fleet is highly advanced.
+
+###Scout
+
+###Runner
+
+###
