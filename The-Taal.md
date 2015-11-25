@@ -48,8 +48,10 @@ It is the workers who most frequently travel the stars acting as diplomats, expl
 ##The Fleet
 The taal fleet is highly advanced.
 
-###Scout
+###Scout - Cutter
 
-###Runner
+###Runner - Corvette
 
-###
+###Frigate
+
+###Dreadnaught
