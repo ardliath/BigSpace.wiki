@@ -9,16 +9,26 @@ A list of races in the BigSpace galaxy.
 ##Khaan
 ##Syvryax
 ##Venn
+The Venn are a diminutive race with long pointy ears and small sharp teeth. They have made astounding advancements recently in the field of terraforming.
+
 ##Bahrain
 ##Urcuts
 ##Tommel
+The Tommel are a primitive humanoid race. Their technology is roughly equivalent to earth's feudal age. To date they have not had any extraterrestrial contact.
+
 ##Shaan
 ##Bindi
+The Bindi are a disparate band of families scattered over a small area of space. Each colony numbers between ten and fifty thousand, many of their race find work as traders or labourers.
+
 ##Zian
 ##Upnald
 ##Incanti
 ##Doone
+The Doone are a financial power to be reckoned with. It's said that every ship in the galaxy has a component manufactured by a Doone owned corporation. How true this claim is has yet to be determined but their financial connections should not be underestimated!
+ 
 ##Morkai
 ##Human
+Humanity is a recent player on the galactic stage. Only recently recovered from their planet's Third World War they made contact with the Bindi after detecting one of their ships refuelling in their home sector. Since then humanity have assimilated themselves into the local political area bringing fresh ideas to a rather antiquated region of space.
+
 ##Spoke
 ##Thum
