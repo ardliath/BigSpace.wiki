@@ -54,4 +54,6 @@ The taal fleet is highly advanced.
 
 ###Frigate
 
+###Cruiser
+
 ###Dreadnaught
