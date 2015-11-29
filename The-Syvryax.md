@@ -16,6 +16,8 @@ Knowing first hand what the people Besbaann were going through the Syvrax (espec
 
 After sweeping away the last traces of the former empire the Syvrax carved out their area of the galaxy, liberated worlds were isolated with the now overwhelming Syvrax armada. The rules were simple, outsiders entering Syvrax space would be turned around with extreme prejudice.
 
+Where the Varback Empire had been organised and structured the Syvrax were isolationist, xenophobic and deadly. These genetically engineered warriors will stop at nothing to defend what they see as theirs.
+
 #Biology
 
 #Society
