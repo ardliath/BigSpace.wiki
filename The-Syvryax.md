@@ -1,0 +1,1 @@
+Originally a peaceful and progressive society The Syvryax were changed forever when their home world was invaded by the Varback Empire. Today the Syvrax are a xenophobic, aggressive and isolationist society.
