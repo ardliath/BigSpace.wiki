@@ -43,4 +43,4 @@ Humanity is a recent player on the galactic stage. Only recently recovered from 
 ##Chitchi
 
 ##Arachnoids
-The Arachnoids are an unusual race most akin to Earth's arachnids. Communicating with a hive mind and travelling through space on vast organic spore ships an infestation of Arachnoids often spells doom for any unfortunate planet they arrive on.
+[[The Arachnoids]] are an unusual race most akin to Earth's arachnids. Communicating with a hive mind and travelling through space on vast organic spore ships an infestation of Arachnoids often spells doom for any unfortunate planet they arrive on.
