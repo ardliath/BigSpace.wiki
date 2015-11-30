@@ -8,7 +8,7 @@ A list of races in the BigSpace galaxy.
 ##Imlill
 ##Khaan
 ##Syvryax
-Originally a peaceful and progressive society [[The Syvryax]] were changed forever when their home world was invaded by the [[Varback Empire|The Varback]]. Today the Syvrax are a xenophobic, aggressive and isolationist society.
+Originally a peaceful and progressive society [[The Syvrax]] were changed forever when their home world was invaded by the [[Varback Empire|The Varback]]. Today the Syvrax are a xenophobic, aggressive and isolationist society.
 
 ##Venn
 The Venn are a diminutive race with long pointy ears and small sharp teeth. They have made astounding advancements recently in the field of terraforming.
