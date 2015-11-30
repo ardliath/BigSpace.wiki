@@ -38,4 +38,4 @@ Humanity is a recent player on the galactic stage. Only recently recovered from 
 ##Baask
 
 ##Varback
-[[The Varback]] controlled a vast empire less than a millennia ago, an empire which was systematically destroyed by [[the Syvrax]]. Today the Varbrack only control a handful of worlds, the most meagre of its colonies. The Varbrack homeworld has long since fallen to their former slaves.
+[[The Varback]] controlled a vast empire less than a millennia ago, an empire which was systematically destroyed by [[the Syvrax]]. Today the Varbrack only control a handful of worlds, the most meagre of its colonies. The Varbrack homeworld has long since fallen to their former slaves a thought which pains every Varbrack to this day.
